@@ -64,6 +64,7 @@
         <bcpkix-jdk18on.version>1.87</bcpkix-jdk18on.version>
         <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
         <bcutil-jdk18on.version>1.87</bcutil-jdk18on.version>
+        <commons-codec.version>1.23.0</commons-codec.version>
         <commons-collections4.version>4.6.0</commons-collections4.version>
         <commons-fileupload.version>1.6.0</commons-fileupload.version>
         <commons-io.version>2.22.0</commons-io.version>
@@ -119,6 +120,7 @@
 
         <!--以下为特殊处理, 统一依赖的不同版本、处理依赖漏洞等。-->
         <asm.version>9.11.1</asm.version>
+        <!--zookeeper 依赖该模块，版本比较低，手动控制减少 CVE-->
         <audience-annotations.version>0.15.1</audience-annotations.version>
         <dom4j.version>2.2.0</dom4j.version>
         <error_prone_annotations.version>2.53.0</error_prone_annotations.version>
@@ -132,6 +134,7 @@
         <!--redisson 依赖 Kryo 版本为 5.6.2，去除版本控制后会变成 4.0.4-->
         <kryo.version>5.7.1</kryo.version>
         <objenesis.version>3.6</objenesis.version>
+        <!--spring kafka 会依赖该模块-->
         <snappy-java.version>1.1.10.12</snappy-java.version>
         <!--fix CVE-2024-51504 -->
         <zookeeper.verison>3.10.0</zookeeper.verison>
@@ -285,6 +288,11 @@
                 <groupId>org.bouncycastle</groupId>
                 <artifactId>bcutil-jdk18on</artifactId>
                 <version>${bcutil-jdk18on.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>commons-codec</groupId>
+                <artifactId>commons-codec</artifactId>
+                <version>${commons-codec.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.commons</groupId>
