@@ -120,7 +120,6 @@
         <!--以下为特殊处理, 统一依赖的不同版本、处理依赖漏洞等。-->
         <asm.version>9.11.1</asm.version>
         <audience-annotations.version>0.15.1</audience-annotations.version>
-        <classgraph.version>4.8.199</classgraph.version>
         <dom4j.version>2.2.0</dom4j.version>
         <error_prone_annotations.version>2.53.0</error_prone_annotations.version>
         <HdrHistogram.version>2.2.2</HdrHistogram.version>
@@ -510,11 +509,6 @@
                 <version>${audience-annotations.version}</version>
             </dependency>
             <!--统一控制classgraph版本，去除大量重复版本依赖-->
-            <dependency>
-                <groupId>io.github.classgraph</groupId>
-                <artifactId>classgraph</artifactId>
-                <version>${classgraph.version}</version>
-            </dependency>
             <dependency>
                 <groupId>org.dom4j</groupId>
                 <artifactId>dom4j</artifactId>
