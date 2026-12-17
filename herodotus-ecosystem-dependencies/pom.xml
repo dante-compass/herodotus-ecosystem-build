@@ -17,26 +17,26 @@
     <description>Herodotus Ecosystem Dependencies</description>
     <name>${project.artifactId}</name>
 
-    <url>https://github.com/dante-compass/herodotus-ecosystem-build</url>
-
     <licenses>
         <license>
             <name>Apache License Version 2.0</name>
-            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-            <distribution>repo</distribution>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
         </license>
     </licenses>
-
-    <organization>
-        <name>Herodotus Software</name>
-        <url>https://www.herodotus.cn</url>
-    </organization>
 
     <scm>
         <url>https://github.com/dante-compass/herodotus-ecosystem-build</url>
         <connection>scm:git:git@github.com:dante-compass/herodotus-ecosystem-build.git</connection>
         <developerConnection>scm:git:git@github.com:dante-compass/herodotus-ecosystem-build.git</developerConnection>
+        <tag>HEAD</tag>
     </scm>
+
+    <url>https://www.herodotus.cn</url>
+
+    <organization>
+        <name>Dromara</name>
+        <url>https://dromara.org</url>
+    </organization>
 
     <developers>
         <developer>
@@ -44,7 +44,8 @@
             <name>码匠君</name>
             <email>herodotus@aliyun.com</email>
             <organization>Dromara</organization>
-            <organizationUrl>https://github.com/dromara</organizationUrl>
+            <organizationUrl>https://dromara.org</organizationUrl>
+            <url>https://github.com/herodotus-ecosystem</url>
         </developer>
     </developers>
 
