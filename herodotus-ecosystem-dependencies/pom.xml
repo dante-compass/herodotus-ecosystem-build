@@ -121,7 +121,7 @@
         <sm-crypto-v2.version>2.0.2</sm-crypto-v2.version>
         <sweetalert2.verison>11.26.28</sweetalert2.verison>
         <tabler.version>1.8.4</tabler.version>
-        <vue.version>3.5.47</vue.version>
+        <vue.version>3.5.48</vue.version>
 
         <!--以下为特殊处理, 统一依赖的不同版本、处理依赖漏洞等。-->
         <asm.version>9.11.1</asm.version>
