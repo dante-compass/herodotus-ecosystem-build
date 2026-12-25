@@ -7,7 +7,7 @@
     <parent>
         <groupId>cn.herodotus.ecosystem</groupId>
         <artifactId>herodotus-ecosystem-parent</artifactId>
-        <version>4.2.0.0</version>
+        <version>4.2.1.0</version>
         <relativePath>../herodotus-ecosystem-parent/pom.xml</relativePath>
     </parent>
 
@@ -17,26 +17,31 @@
     <description>Herodotus Ecosystem Dependencies</description>
     <name>${project.artifactId}</name>
 
-    <url>https://github.com/dante-compass/herodotus-ecosystem-build</url>
-
     <licenses>
         <license>
             <name>Apache License Version 2.0</name>
-            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
-            <distribution>repo</distribution>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
         </license>
     </licenses>
-
-    <organization>
-        <name>Herodotus Software</name>
-        <url>https://www.herodotus.cn</url>
-    </organization>
 
     <scm>
         <url>https://github.com/dante-compass/herodotus-ecosystem-build</url>
         <connection>scm:git:git@github.com:dante-compass/herodotus-ecosystem-build.git</connection>
         <developerConnection>scm:git:git@github.com:dante-compass/herodotus-ecosystem-build.git</developerConnection>
+        <tag>HEAD</tag>
     </scm>
+
+    <issueManagement>
+        <system>Gitee</system>
+        <url>https://gitee.com/dante-compass/herodotus-ecosystem-build/issues</url>
+    </issueManagement>
+
+    <url>https://www.herodotus.cn</url>
+
+    <organization>
+        <name>Dromara</name>
+        <url>https://dromara.org</url>
+    </organization>
 
     <developers>
         <developer>
@@ -44,7 +49,8 @@
             <name>码匠君</name>
             <email>herodotus@aliyun.com</email>
             <organization>Dromara</organization>
-            <organizationUrl>https://github.com/dromara</organizationUrl>
+            <organizationUrl>https://dromara.org</organizationUrl>
+            <url>https://github.com/herodotus-ecosystem</url>
         </developer>
     </developers>
 
@@ -57,8 +63,8 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!--Application Dependencies-->
-        <alipay-sdk-java.version>4.40.1107.ALL</alipay-sdk-java.version>
-        <anduin.verison>2.4.0</anduin.verison>
+        <alipay-sdk-java.version>4.40.1125.ALL</alipay-sdk-java.version>
+        <anduin.verison>2.5.0</anduin.verison>
         <animated-gif-lib.version>1.4</animated-gif-lib.version>
         <antisamy.version>1.7.8</antisamy.version>
         <bcpkix-jdk18on.version>1.87</bcpkix-jdk18on.version>
@@ -68,12 +74,12 @@
         <commons-fileupload.version>1.6.0</commons-fileupload.version>
         <commons-io.version>2.22.0</commons-io.version>
         <commons-text.version>1.15.0</commons-text.version>
-        <fastjson2.version>2.0.66</fastjson2.version>
+        <fastjson2.version>2.0.67</fastjson2.version>
         <guava.version>33.8.0-jre</guava.version>
         <hutool.version>7.0.0-M8</hutool.version>
         <hypersistence-utils-hibernate-73.version>3.16.1</hypersistence-utils-hibernate-73.version>
         <influxdb3-java.version>1.11.1</influxdb3-java.version>
-        <jasypt-spring-boot-starter.version>6.0.0</jasypt-spring-boot-starter.version>
+        <jasypt-spring-boot-starter.version>6.1.1</jasypt-spring-boot-starter.version>
         <jetcache.version>2.8.0.RC</jetcache.version>
         <jsonschema-generator.version>5.0.0</jsonschema-generator.version>
         <json-schema-validator.version>3.0.9</json-schema-validator.version>
@@ -81,29 +87,29 @@
         <logstash-logback-encoder.version>9.0</logstash-logback-encoder.version>
         <loki-logback-appender.version>2.1.1</loki-logback-appender.version>
         <!--protobuf 要和当前系统内使用 protobuf 的版本相匹配-->
-        <loki-protobuf.version>1.0.0_pb4.36.0</loki-protobuf.version>
+        <loki-protobuf.version>1.0.1_pb4.36.0</loki-protobuf.version>
         <mybatis.version>3.6.0</mybatis.version>
         <mybatis-plus.version>3.5.19</mybatis-plus.version>
         <mvel2.version>2.6.0.Final</mvel2.version>
         <nacos.version>3.3.1</nacos.version>
         <opengauss-jdbc.version>7.0.0-og</opengauss-jdbc.version>
-        <operaton-bpm-spring-boot-starter-rest.version>2.2.2</operaton-bpm-spring-boot-starter-rest.version>
+        <operaton-bpm-spring-boot-starter-rest.version>2.2.3</operaton-bpm-spring-boot-starter-rest.version>
         <p6spy.version>4.1.2</p6spy.version>
         <redisson.version>4.9.0</redisson.version>
         <skywalking.version>9.8.0</skywalking.version>
-        <sms4j-spring-boot-starter.version>3.3.6</sms4j-spring-boot-starter.version>
-        <software.amazon.awssdk.version>2.61.0</software.amazon.awssdk.version>
+        <sms4j-spring-boot-starter.version>3.3.7</sms4j-spring-boot-starter.version>
+        <software.amazon.awssdk.version>2.61.7</software.amazon.awssdk.version>
         <software.amazon.awssdk.crt.version>0.50.3</software.amazon.awssdk.crt.version>
-        <springdoc.version>3.3.0</springdoc.version>
-        <spring-ai-bom.version>2.1.0</spring-ai-bom.version>
+        <springdoc.version>3.3.1</springdoc.version>
+        <spring-ai-bom.version>2.1.1</spring-ai-bom.version>
         <spring-boot-admin-dependencies.version>4.2.0</spring-boot-admin-dependencies.version>
-        <spring-cloud-dependencies.version>2026.0.0</spring-cloud-dependencies.version>
+        <spring-cloud-dependencies.version>2026.0.1</spring-cloud-dependencies.version>
         <spring-cloud-alibaba-dependencies.version>2025.1.0.0</spring-cloud-alibaba-dependencies.version>
-        <spring-cloud-tencent-dependencies.version>2.2.0.0-2025.1.1</spring-cloud-tencent-dependencies.version>
+        <spring-cloud-tencent-dependencies.version>2.2.1.0-2025.1.1</spring-cloud-tencent-dependencies.version>
         <transmittable-thread-local.version>2.14.5</transmittable-thread-local.version>
         <wx-java-bom.version>4.8.7.B</wx-java-bom.version>
         <webauthn4j.version>0.32.1.RELEASE</webauthn4j.version>
-        <zxing.version>3.5.4</zxing.version>
+        <zxing.version>3.6.0</zxing.version>
 
         <!--Webjars 主要用于内置基于 thymeleaf 的自定义页面-->
         <bootstrap.version>5.3.9</bootstrap.version>
@@ -111,11 +117,11 @@
         <inter-ui.version>4.1.1</inter-ui.version>
         <jquery.version>3.7.1</jquery.version>
         <mdi__font.version>7.4.47</mdi__font.version>
-        <quasar.version>2.36.0</quasar.version>
+        <quasar.version>2.37.0</quasar.version>
         <sm-crypto-v2.version>2.0.2</sm-crypto-v2.version>
-        <sweetalert2.verison>11.26.28</sweetalert2.verison>
-        <tabler.version>1.8.3</tabler.version>
-        <vue.version>3.5.47</vue.version>
+        <sweetalert2.verison>11.26.29</sweetalert2.verison>
+        <tabler.version>1.8.6</tabler.version>
+        <vue.version>3.5.48</vue.version>
 
         <!--以下为特殊处理, 统一依赖的不同版本、处理依赖漏洞等。-->
         <asm.version>9.11.1</asm.version>
@@ -134,7 +140,7 @@
         <kryo.version>5.7.1</kryo.version>
         <objenesis.version>3.6</objenesis.version>
         <!--spring kafka 会依赖该模块-->
-        <snappy-java.version>1.1.10.12</snappy-java.version>
+        <snappy-java.version>1.1.10.13</snappy-java.version>
         <!--fix CVE-2024-51504 -->
         <zookeeper.verison>3.10.0</zookeeper.verison>
     </properties>
