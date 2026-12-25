@@ -13,7 +13,7 @@
 
     <groupId>cn.herodotus.ecosystem</groupId>
     <artifactId>herodotus-ecosystem-parent</artifactId>
-    <version>4.2.1.0</version>
+    <version>4.2.1.1</version>
     <packaging>pom</packaging>
 
     <description>Herodotus Ecosystem Parent</description>
@@ -137,6 +137,7 @@
                     <artifactId>maven-javadoc-plugin</artifactId>
                     <configuration>
                         <show>package</show>
+                        <doclint>none</doclint>
                         <tags>
                             <tag>
                                 <name>date</name>
