@@ -89,6 +89,7 @@
         <loki-logback-appender.version>2.1.1</loki-logback-appender.version>
         <!--protobuf 要和当前系统内使用 protobuf 的版本相匹配-->
         <loki-protobuf.version>1.0.1_pb4.36.0</loki-protobuf.version>
+        <maxmind-db.version>4.2.0</maxmind-db.version>
         <mybatis.version>3.6.0</mybatis.version>
         <mybatis-plus.version>3.5.19</mybatis-plus.version>
         <mvel2.version>2.6.0.Final</mvel2.version>
@@ -376,6 +377,11 @@
                 <groupId>com.github.loki4j</groupId>
                 <artifactId>loki-protobuf</artifactId>
                 <version>${loki-protobuf.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.maxmind.db</groupId>
+                <artifactId>maxmind-db</artifactId>
+                <version>${maxmind-db.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.mybatis</groupId>
