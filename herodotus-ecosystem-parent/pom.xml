@@ -137,6 +137,7 @@
                     <artifactId>maven-javadoc-plugin</artifactId>
                     <configuration>
                         <show>package</show>
+                        <!--必须要加该配置或者将所有带泛型的代码全部增加注释，否则发布中央仓库检查文档合规会抛错导致发布失败-->
                         <doclint>none</doclint>
                         <tags>
                             <tag>
