@@ -76,7 +76,7 @@
         <commons-text.version>1.15.0</commons-text.version>
         <fastjson2.version>2.0.67</fastjson2.version>
         <guava.version>33.8.0-jre</guava.version>
-        <hutool.version>7.0.0-M8</hutool.version>
+        <hutool.version>7.0.0</hutool.version>
         <hypersistence-utils-hibernate-73.version>3.16.2</hypersistence-utils-hibernate-73.version>
         <influxdb3-java.version>1.11.1</influxdb3-java.version>
         <jasypt-spring-boot-starter.version>6.2.1</jasypt-spring-boot-starter.version>
@@ -133,7 +133,7 @@
         <HdrHistogram.version>2.2.2</HdrHistogram.version>
         <httpclient.verison>4.5.14</httpclient.verison>
         <!--sms4j 依赖 hutool 5，但更新频率低，在此进行统一升级和版本控制-->
-        <hutool5.version>5.8.48</hutool5.version>
+        <hutool5.version>5.9.0</hutool5.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
         <javassist.version>3.33.0-GA</javassist.version>
         <joda-time.version>2.15.2</joda-time.version>
