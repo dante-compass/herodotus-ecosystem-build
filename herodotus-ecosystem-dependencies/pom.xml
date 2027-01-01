@@ -63,7 +63,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!--Application Dependencies-->
-        <alipay-sdk-java.version>4.40.1131.ALL</alipay-sdk-java.version>
+        <alipay-sdk-java.version>4.40.1132.ALL</alipay-sdk-java.version>
         <anduin.verison>2.5.0</anduin.verison>
         <animated-gif-lib.version>1.4</animated-gif-lib.version>
         <antisamy.version>1.7.8</antisamy.version>
@@ -79,7 +79,7 @@
         <hutool.version>7.0.0</hutool.version>
         <hypersistence-utils-hibernate-73.version>3.16.2</hypersistence-utils-hibernate-73.version>
         <influxdb3-java.version>1.11.1</influxdb3-java.version>
-        <jasypt-spring-boot-starter.version>6.2.1</jasypt-spring-boot-starter.version>
+        <jasypt-spring-boot-starter.version>7.2.1</jasypt-spring-boot-starter.version>
         <jetcache.version>2.8.0.RC</jetcache.version>
         <jsonschema-generator.version>5.0.0</jsonschema-generator.version>
         <json-schema-validator.version>3.0.9</json-schema-validator.version>
